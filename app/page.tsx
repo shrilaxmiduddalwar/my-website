@@ -168,6 +168,13 @@ export default function HomePage() {
 
           <nav className={`nav-links ${mobileMenuOpen ? "mobile-open" : ""}`} id="nav-menu">
             <a
+              href="#inquiry"
+              className={activeSection === "inquiry" ? "active" : ""}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Inquiry
+            </a>
+            <a
               href="#about"
               className={activeSection === "about" ? "active" : ""}
               onClick={() => setMobileMenuOpen(false)}
@@ -194,13 +201,6 @@ export default function HomePage() {
               onClick={() => setMobileMenuOpen(false)}
             >
               Tachyon
-            </a>
-            <a
-              href="#inquiry"
-              className={activeSection === "inquiry" ? "active" : ""}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Inquiry
             </a>
             <a
               href="#clients"
@@ -298,6 +298,9 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* Lead Generation & Qualification Form Section */}
+        <ProjectInquiryForm />
 
         {/* About Section */}
         <section id="about" className="section-block glass-section-light">
@@ -638,9 +641,6 @@ export default function HomePage() {
             </div>
           </div>
         </section>
-
-        {/* Lead Generation & Qualification Form Section */}
-        <ProjectInquiryForm />
 
         {/* Clients & Client Stores Section */}
         <section id="clients" className="section-block glass-section-alt">
