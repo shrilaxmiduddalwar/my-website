@@ -34,6 +34,9 @@ export const metadata: Metadata = {
     "custom trading bot developer",
     "Tachyon trading terminal",
     "Bloom Street",
+    "I Like PDFs",
+    "free PDF tools",
+    "merge compress convert PDF free",
   ],
   authors: [{ name: "Ignito Corporation" }],
   metadataBase: new URL("https://ignitocorporation.com"),
@@ -148,6 +151,21 @@ export default function RootLayout({
           "https://x.com/Ignito485001",
           "https://www.linkedin.com/company/ignito-corporation/about/",
         ],
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.ilikepdfs.com/#app",
+        name: "I Like PDFs",
+        url: "https://www.ilikepdfs.com",
+        description:
+          "Free online PDF tools in Hindi and English: merge, split, compress, convert, rotate, unlock, sign and edit PDFs. No sign-up, no watermark.",
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Any",
+        inLanguage: ["en", "hi"],
+        offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+        publisher: {
+          "@id": "https://ignitocorporation.com/#organization",
+        },
       },
       {
         "@type": "WebSite",

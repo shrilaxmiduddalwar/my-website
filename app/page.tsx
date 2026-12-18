@@ -175,6 +175,13 @@ export default function HomePage() {
               Inquiry
             </a>
             <a
+              href="#ilikepdfs"
+              className={activeSection === "ilikepdfs" ? "active" : ""}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              PDF Tools
+            </a>
+            <a
               href="#about"
               className={activeSection === "about" ? "active" : ""}
               onClick={() => setMobileMenuOpen(false)}
@@ -230,6 +237,12 @@ export default function HomePage() {
           <div className="hero">
             <div className="hero-grid">
               <div className="hero-content fade-up">
+                <a className="ilp-announce" href="#ilikepdfs">
+                  <span className="ilp-announce-new">New</span>
+                  <img src="/ilikepdfs-logo.svg" alt="" width={18} height={18} aria-hidden="true" />
+                  <span>I Like PDFs: free PDF tools, now live</span>
+                  <i className="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
                 <div className="hero-badge bg-white/90 backdrop-blur-md border border-blue-200 shadow-sm">
                   <i className="fas fa-wand-magic-sparkles text-blue-600"></i> AI & Business Automation Specialists
                 </div>
@@ -295,6 +308,82 @@ export default function HomePage() {
                   </div>
                 </div>
               </aside>
+            </div>
+          </div>
+        </section>
+
+        {/* I Like PDFs - New Product */}
+        <section id="ilikepdfs" className="ilp-section">
+          <div className="ilp-card fade-up">
+            <div className="ilp-grid">
+              <div className="ilp-info">
+                <div className="ilp-brand">
+                  <img src="/ilikepdfs-logo.svg" alt="I Like PDFs logo" width={56} height={56} />
+                  <div>
+                    <div className="ilp-brand-name">I Like PDFs</div>
+                    <div className="ilp-brand-url">www.ilikepdfs.com</div>
+                  </div>
+                  <span className="ilp-live">
+                    <span className="ilp-live-dot"></span> New &bull; Live now
+                  </span>
+                </div>
+
+                <h2 className="ilp-title">
+                  All the PDF tools you need, <span>100% free</span>
+                </h2>
+                <p className="ilp-desc">
+                  Our new product. Merge, split, compress, convert, sign and edit PDFs in a few clicks, in Hindi or English. No sign-up and no watermark.
+                </p>
+
+                <div className="ilp-perks">
+                  <span><i className="fas fa-circle-check"></i> 100% free</span>
+                  <span><i className="fas fa-user-slash"></i> No sign-up</span>
+                  <span><i className="fas fa-droplet-slash"></i> No watermark</span>
+                  <span><i className="fas fa-language"></i> Hindi &amp; English</span>
+                </div>
+
+                <div className="ilp-actions">
+                  <a
+                    className="btn ilp-btn"
+                    href="https://www.ilikepdfs.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i className="fas fa-file-pdf"></i> Open I Like PDFs
+                    <i className="fas fa-arrow-up-right-from-square" style={{ fontSize: "0.8rem" }}></i>
+                  </a>
+                </div>
+              </div>
+
+              <div className="ilp-tools" aria-label="Popular tools on I Like PDFs">
+                {[
+                  { icon: "fa-object-group", name: "Merge PDF" },
+                  { icon: "fa-compress", name: "Compress PDF" },
+                  { icon: "fa-file-word", name: "PDF to Word" },
+                  { icon: "fa-file-image", name: "JPG to PDF" },
+                  { icon: "fa-signature", name: "Sign PDF" },
+                  { icon: "fa-unlock", name: "Unlock PDF" },
+                  { icon: "fa-pen-to-square", name: "Edit PDF" },
+                  { icon: "fa-wand-magic-sparkles", name: "Chat with PDF (AI)" },
+                ].map((tool) => (
+                  <a
+                    key={tool.name}
+                    className="ilp-tool"
+                    href="https://www.ilikepdfs.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i className={`fas ${tool.icon}`}></i>
+                    <span>{tool.name}</span>
+                  </a>
+                ))}
+                <div className="ilp-tool-note">
+                  <i className="fas fa-id-card"></i>
+                  <span>
+                    Also: OCR, PDF to Excel/PPT, watermark, redact, AI summary, image tools, plus presets for Indian government forms (exact file sizes, Aadhaar and e-PAN unlock).
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -1206,6 +1295,7 @@ export default function HomePage() {
             <div className="footer-col">
               <h4>Company</h4>
               <a href="#about">About Us</a>
+              <a href="https://www.ilikepdfs.com" target="_blank" rel="noopener noreferrer">I Like PDFs (New)</a>
               <a href="#project">Flagship Product</a>
               <a href="#tachyon">Tachyon (Coming Soon)</a>
               <a href="#clients">Clients</a>
