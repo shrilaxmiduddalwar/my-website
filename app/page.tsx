@@ -5,7 +5,6 @@ import Link from "next/link";
 import { CloudShader } from "@/components/ui/cloud-shader";
 import { PaperPlanesWind } from "@/components/paper-planes-wind";
 import { ProjectInquiryForm } from "@/components/project-inquiry-form";
-import { GrasshopperMascot } from "@/components/grasshopper-mascot";
 
 export default function HomePage() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -131,11 +130,6 @@ export default function HomePage() {
 
       {/* 2. ANIMATED WIND BREEZE & FLOATING PAPER PLANES */}
       <PaperPlanesWind />
-
-      {/* 3. INTERACTIVE 3D BABYCO MASCOT */}
-      <GrasshopperMascot />
-
-
 
       {/* Header Navigation with Frosted Blur Glass */}
       <header id="site-header" className={`sticky top-0 z-50 ${isScrolled ? "scrolled" : ""}`}>
